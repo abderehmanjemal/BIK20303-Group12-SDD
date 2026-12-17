@@ -4,7 +4,7 @@
 **Course:** BIK20303 Software Design · Semester I 2026/2027
 **Group:** 12 (SmartLab Solutions) · Section 2
 **Lecturer:** Dr. Nur Liyana Binti Sulaiman
-**Project Status:** In progress
+**Project Status:** Preparing for the 28 Dec presentation
 
 ## Group Members
 
