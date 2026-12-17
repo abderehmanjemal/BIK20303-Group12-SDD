@@ -6,6 +6,9 @@
 
 ## 2. Equipment Booking
 
+
+## 3. Smart Locker Release (U1)
+
 ```text
 PROCEDURE validateScan(token, slotId)
     pass ← findPassByToken(token)
@@ -33,10 +36,6 @@ PROCEDURE validateScan(token, slotId)
     RETURN "SLOT_OPEN"
 END PROCEDURE
 ```
-
-## 3. Smart Locker Release (U1)
-
-
 
 ## 4. Return, Fine and Risk Check (U2)
 
